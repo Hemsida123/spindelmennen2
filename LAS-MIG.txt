@@ -1,0 +1,6 @@
+SPINDELMÄNNEN – DESIGNFÖRSLAG
+Ladda upp hela innehållet, inklusive assets, till GitHub Pages eller webbhotell.
+Offertformuläret skapar ett mejl till info@spindelmennen.com. Det skickar inte via en server.
+Sidan är märkt noindex för att designförslaget inte ska konkurrera med originalet. Ta bort noindex och bekräfta canonical-adresser vid slutlig publicering.
+Äldre rena URL:er har kompatibilitetssidor. För produktionsflytt, använd riktiga 301-omdirigeringar på webbhotellet.
+Omdömen: tre källbelagda citat från Trustpilot med respektive originallänk. Inga påhittade genomsnittsbetyg.
